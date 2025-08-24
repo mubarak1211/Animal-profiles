@@ -1,0 +1,49 @@
+*{
+    text-align: center;
+}
+button{
+    margin: 1%;
+    border-radius: 3px solid gold;
+}
+button:hover{
+    cursor: grab;
+}
+.up{
+    background-color: beige;
+}
+.homebtn{
+    height: 30px;
+    text-align: center;
+    margin: 10px;
+    background-color: skyblue;
+    border-radius: 8px ;
+    border-color: white;
+}
+.homebtn:hover{
+    box-shadow: grey 2px 2px;
+}
+img{
+    height: 80%;
+    width: 80%;
+    padding: 2%;
+    border-radius: 20px;
+
+  
+}
+.post{
+    border: 2px solid beige;
+    border-radius: 5px;
+    height: 600px;
+    width: 40%;
+    margin: 3%;
+    
+}
+.posts{
+  
+  display: flex;
+  flex-direction: row;
+ flex-wrap: wrap;
+ align-items: flex-start;
+   
+    
+}

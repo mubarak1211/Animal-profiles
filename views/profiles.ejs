@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animal</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div><h1> Welome to instaProfile page of@<%=username%></h1></div>
+  <button style="background-color: blue; color: white; border-radius: 8px;" >Follow</button>
+  <button>Message</button>
+  
+    <h3>Followers :<%=profileData.followers%> &nbsp; &nbsp; Following : <%=profileData.following%></h3>
+    <hr>
+    <h2>Recent Posts</h2>
+    <div class="posts">
+    <%for(let post of profileData.posts){%>
+        <div class="post"> 
+      <img src="<%=post.image%>" alt="img">
+      <h4>Likes : <%=post.likes %></h4>
+      <h4>comments : <%=post.comments%></h4>
+        </div>
+   <% }%>
+   </div>
+  
+   
+
+  
+    <footer>
+      <button class="back">Back</button>
+    </footer>
+     <script >
+    let btn=document.querySelector(".back");
+    btn.addEventListener("click",()=>{
+      window.location.href = "/home";
+    })
+   </script>
+</body>
+</html>
